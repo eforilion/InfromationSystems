@@ -68,9 +68,10 @@ class CheeseDepartment:
 
     @staticmethod
     def estimate_yield(milk_liters):
-        return milk_liters*0.1ז;
+        return milk_liters*0.1
 
 
+print("Github practice")
 
 
 
